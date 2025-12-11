@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.hospital.controller.PatientsController">
+   <children>
+      <VBox spacing="10.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0" style="-fx-padding: 20;">
+         <children>
+            <Label text="Patients" textFill="#2c3e50">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Label>
+            <HBox spacing="10">
+               <children>
+                  <TextField fx:id="searchField" promptText="Search by name, phone or email" HBox.hgrow="ALWAYS" />
+                  <ComboBox fx:id="genderFilter" prefWidth="140.0" />
+                  <Button fx:id="searchBtn" text="Search" />
+                  <Button fx:id="clearBtn" text="Clear" />
+                  <Button fx:id="deleteBtn" text="Delete" />
+               </children>
+            </HBox>
+            <TableView fx:id="patientTable" prefHeight="400.0" VBox.vgrow="ALWAYS">
+               <columns>
+                  <TableColumn fx:id="idColumn" prefWidth="60.0" text="ID" />
+                  <TableColumn fx:id="firstNameColumn" prefWidth="150.0" text="First Name" />
+                  <TableColumn fx:id="lastNameColumn" prefWidth="150.0" text="Last Name" />
+                  <TableColumn fx:id="dobColumn" prefWidth="120.0" text="DOB" />
+                  <TableColumn fx:id="genderColumn" prefWidth="100.0" text="Gender" />
+                  <TableColumn fx:id="phoneColumn" prefWidth="150.0" text="Phone" />
+                  <TableColumn fx:id="emailColumn" prefWidth="240.0" text="Email" />
+               </columns>
+            </TableView>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

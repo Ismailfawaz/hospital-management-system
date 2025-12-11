@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.hospital.controller.DoctorsController">
+   <children>
+      <VBox spacing="10.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0" style="-fx-padding: 20;">
+         <children>
+            <Label text="Doctors" textFill="#2c3e50">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Label>
+            <HBox spacing="10">
+               <children>
+                  <TextField fx:id="searchField" promptText="Search by name, phone, email or specialization" HBox.hgrow="ALWAYS" />
+                  <ComboBox fx:id="specializationFilter" prefWidth="180.0" />
+                  <Button fx:id="searchBtn" text="Search" />
+                  <Button fx:id="clearBtn" text="Clear" />
+               </children>
+            </HBox>
+            <TableView fx:id="doctorTable" prefHeight="400.0" VBox.vgrow="ALWAYS">
+               <columns>
+                  <TableColumn fx:id="idColumn" prefWidth="60.0" text="ID" />
+                  <TableColumn fx:id="firstNameColumn" prefWidth="140.0" text="First Name" />
+                  <TableColumn fx:id="lastNameColumn" prefWidth="140.0" text="Last Name" />
+                  <TableColumn fx:id="specializationColumn" prefWidth="180.0" text="Specialization" />
+                  <TableColumn fx:id="phoneColumn" prefWidth="150.0" text="Phone" />
+                  <TableColumn fx:id="emailColumn" prefWidth="240.0" text="Email" />
+               </columns>
+            </TableView>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

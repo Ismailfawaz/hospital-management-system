@@ -1,0 +1,21 @@
+{
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.project.sourcePaths": [
+        "src/main/java"
+    ],
+    "java.project.outputPath": "out",
+    "java.project.referencedLibraries": [
+        "src\\main\\java\\com\\hospital\\lib\\javafx.base.jar",
+        "src\\main\\java\\com\\hospital\\lib\\javafx.controls.jar",
+        "src\\main\\java\\com\\hospital\\lib\\javafx.fxml.jar",
+        "src\\main\\java\\com\\hospital\\lib\\javafx.graphics.jar",
+        "src\\main\\java\\com\\hospital\\lib\\javafx.media.jar",
+        "src\\main\\java\\com\\hospital\\lib\\javafx.swing.jar",
+        "src\\main\\java\\com\\hospital\\lib\\javafx.web.jar",
+        "src\\main\\java\\com\\hospital\\lib\\javafx-swt.jar",
+        "src\\main\\java\\com\\hospital\\lib\\jdk.jsobject.jar",
+        "src\\main\\java\\com\\hospital\\lib\\jfx.incubator.input.jar",
+        "src\\main\\java\\com\\hospital\\lib\\jfx.incubator.richtext.jar",
+        "src\\main\\java\\com\\hospital\\lib\\mysql-connector-j-9.4.0.jar"
+    ]
+}
